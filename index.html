@@ -321,7 +321,7 @@
 
             const handleCopy = (e) => {
                 e.stopPropagation();
-                const linksText = task.links.map(link => link.url).join('\\n');
+                const linksText = task.links.map(link => link.url).join('\n');
                 navigator.clipboard.writeText(linksText).then(() => {
                     setCopied(true);
                     setTimeout(() => setCopied(false), 2000);
